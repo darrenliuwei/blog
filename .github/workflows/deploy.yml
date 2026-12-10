@@ -34,3 +34,27 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./public
+
+      - name: Sync gh-pages to Aliyun
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.ALIYUN_HOST }}
+          username: ${{ secrets.ALIYUN_USER }}
+          key: ${{ secrets.ALIYUN_SSH_KEY }}
+          port: ${{ secrets.ALIYUN_PORT || 22 }}
+          script: |
+            set -e
+            TARGET_DIR="/var/www/hexo-site"
+            REPO_URL="https://github.com/${{ github.repository }}.git"
+
+            mkdir -p "$TARGET_DIR"
+            cd "$TARGET_DIR"
+
+            if [ ! -d ".git" ]; then
+              git init
+              git remote add origin "$REPO_URL"
+            fi
+
+            git fetch --depth=1 origin gh-pages
+            git checkout -B gh-pages origin/gh-pages
+            git clean -fd
