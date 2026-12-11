@@ -1,5 +1,5 @@
 ---
-title: about
+title: about me
 date: 2026-12-11 10:49:22
 ---
 
