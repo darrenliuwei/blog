@@ -15,14 +15,14 @@ hexo.extend.filter.register("theme_inject", function (injects) {
   );
   injects.postLeft.file(
     "default",
-    "source/_inject/google_ads.ejs",
+    "source/_inject/google_ads_side.ejs",
     { key: "value" },
     { cache: true },
     -1,
   );
   injects.postRight.file(
     "default",
-    "source/_inject/google_ads.ejs",
+    "source/_inject/google_ads_side.ejs",
     { key: "value" },
     { cache: true },
     -1,
