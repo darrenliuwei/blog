@@ -36,6 +36,9 @@ tag:
     unit: px # 字号单位
     start_color: "#BBBBEE"
     end_color: "#337ab7"
+custom_head: |
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7115184053783576"
+     crossorigin="anonymous"></script>
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
