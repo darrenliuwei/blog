@@ -9,7 +9,7 @@ description: "菲律宾伟哥"
 keywords:
 author: Darren
 language: zh-CN
-timezone: ""
+timezone: Asia/Shanghai
 navbar:
   blog_title: 菲律宾伟哥
 about:
@@ -29,6 +29,13 @@ index:
       method: "GET"
       headers: {}
       keys: ["hitokoto"]
+tag:
+  tagcloud:
+    min_font: 15
+    max_font: 30
+    unit: px # 字号单位
+    start_color: "#BBBBEE"
+    end_color: "#337ab7"
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'

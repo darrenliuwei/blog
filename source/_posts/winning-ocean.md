@@ -1,5 +1,11 @@
 ---
 title: Winning Ocean海滨校区将于2027年1月3日作为高性价比一对一英语中心重新开放（暑假旺季除外）
+categories:
+  - 菲律宾游学
+tags:
+  - 菲律宾游学
+  - 菲律宾Winning语言学校
+  - 菲律宾语言学校
 ---
 
 ![1](https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20261211-winning-ocean/1.png)
