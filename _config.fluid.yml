@@ -3,17 +3,36 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
-subtitle: ""
-description: ""
+title: 菲律宾伟哥
+subtitle: "菲律宾伟哥"
+description: "菲律宾伟哥"
 keywords:
-author: John Doe
-language: en
+author: Darren
+language: zh-CN
 timezone: ""
+navbar:
+  blog_title: 菲律宾伟哥
+about:
+  icons:
+    - {
+        class: "iconfont icon-github-fill",
+        link: "https://github.com/darrenliuwei",
+        tip: "GitHub",
+      }
+index:
+  slogan:
+    enable: true
+    # text: 这是一条 Slogan
+    api:
+      enable: true
+      url: "https://v1.hitokoto.cn/"
+      method: "GET"
+      headers: {}
+      keys: ["hitokoto"]
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+url: https://blog.sphard.com
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -49,7 +68,8 @@ highlight:
   auto_detect: false
   tab_replace: ""
   wrap: true
-  hljs: false
+  # hljs: false
+  hljs: true
 prismjs:
   preprocess: true
   line_number: true
