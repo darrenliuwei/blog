@@ -26,3 +26,4 @@ tags:
 ![](https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20261211-winning-ocean/16.png)
 ![](https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20261211-winning-ocean/17.png)
 ![](https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20261211-winning-ocean/18.png)
+![](https://r2blogapi.sphard.com/common/%E5%8E%8B%E7%BC%A9-%E8%8F%B2%E6%95%99%E7%BD%91%E8%AF%BE.jpeg)
