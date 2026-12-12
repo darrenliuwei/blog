@@ -1,6 +1,7 @@
 ---
 title: 第一次去菲律宾游学全攻略：从入门科普到出发准备，一篇看懂所有门道
 date: 2026-12-12 22:02:49
+index_img: https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20261212-introduce-study-in-Philippines/1.jpeg
 categories:
   - 菲律宾游学
 tags:
