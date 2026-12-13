@@ -15,5 +15,5 @@ date: 2026-12-11 10:49:22
 
 ![菲律宾外教一对一网课](https://r2blogapi.sphard.com/common/%E5%8E%8B%E7%BC%A9-%E8%8F%B2%E6%95%99%E7%BD%91%E8%AF%BE.jpeg)
 
-[![vultr](https://www.vultr.com/?ref=9634529-9J)](https://www.vultr.com/?ref=9634529-9J)
-[![cloudcone](https://app.cloudcone.com/?ref=3254)](https://app.cloudcone.com/?ref=3254)
+[![vultr](https://r2blogapi.sphard.com/common/banner.png)](https://www.vultr.com/?ref=9634529-9J)
+[![cloudcone](https://r2blogapi.sphard.com/common/Gif_banner.gif)](https://app.cloudcone.com/?ref=3254)
