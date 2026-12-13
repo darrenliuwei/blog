@@ -2,6 +2,8 @@
 title: 碧瑶推荐的一些餐厅
 date: 2026-12-13 12:17:13
 index_img: https://i.imgur.com/6EkyrOC.jpeg
+categories:
+  - 菲律宾
 tags:
   - 碧瑶
   - 碧瑶餐厅
