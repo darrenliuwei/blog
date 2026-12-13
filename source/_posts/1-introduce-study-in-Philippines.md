@@ -117,3 +117,5 @@ tags:
 
 如果你已经做好了准备，不妨放下对“说错语法”的焦虑——在菲律宾的语言学校里，犯错是每天最正常不过的事，大胆开口，你就已经赢了一半。
 ![](https://r2blogapi.sphard.com/common/%E5%8E%8B%E7%BC%A9-%E8%8F%B2%E6%95%99%E7%BD%91%E8%AF%BE.jpeg)
+[![vultr](https://www.vultr.com/?ref=9634529-9J)](https://www.vultr.com/?ref=9634529-9J)
+[![cloudcone](https://app.cloudcone.com/?ref=3254)](https://app.cloudcone.com/?ref=3254)
