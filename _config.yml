@@ -3,14 +3,14 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
-subtitle: ""
-description: ""
+title: 菲律宾伟哥
+subtitle: "菲律宾伟哥"
+description: "菲律宾伟哥的博客"
 keywords:
-author: John Doe
+author: Darren
 language: zh-CN
 # language: en
-timezone: ""
+timezone: "Asia/Shanghai"
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
