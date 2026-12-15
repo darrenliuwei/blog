@@ -1,6 +1,7 @@
 ---
 title: 菲律宾语言学校全名单汇总（按城市区域分布）
 date: 2026-12-15 22:57:31
+index_img: https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20261215-english-schools/20261215-english-schools.jpeg
 categories:
   - 菲律宾游学
 tags:
