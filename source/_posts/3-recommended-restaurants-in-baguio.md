@@ -30,7 +30,7 @@ tags:
 <a href="https://www.vultr.com/?ref=9634529-9J">
 <img src="https://r2blogapi.sphard.com/common/banner.png" width="100%" />
 </a>
-
+<br />
 <a href="https://app.cloudcone.com/?ref=3254">
 <img src="https://r2blogapi.sphard.com/common/Gif_banner.gif" width="100%" />
 </a>
