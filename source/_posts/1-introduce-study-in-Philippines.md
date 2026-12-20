@@ -116,7 +116,7 @@ tags:
 游学最大的魅力，不在于教室里背了多少个单词，而在于当你走出校门，发现自己可以用另一种语言和来自韩国、日本、越南、中东甚至欧美不同背景的同学聊理想、聊美食、一起结伴去看海时，世界突然变宽的那一瞬间。
 
 如果你已经做好了准备，不妨放下对“说错语法”的焦虑——在菲律宾的语言学校里，犯错是每天最正常不过的事，大胆开口，你就已经赢了一半。
-![](https://r2blogapi.sphard.com/common/%E5%8E%8B%E7%BC%A9-%E8%8F%B2%E6%95%99%E7%BD%91%E8%AF%BE.jpeg)
+![](https://r2blogapi.sphard.com/common/%E8%8F%B2%E6%95%99%E7%BD%91%E8%AF%BE-new-%E5%8E%8B%E7%BC%A9.jpeg)
 
 <a href="https://www.vultr.com/?ref=9634529-9J">
 <img src="https://r2blogapi.sphard.com/common/banner.png" width="100%" />

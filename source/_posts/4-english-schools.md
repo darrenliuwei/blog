@@ -296,7 +296,7 @@ _涵盖首都大学附属中心、商务连锁机构以及世界级海岛度假�
 - **学校简介**：位于薄荷岛邦劳岛（Panglao）与塔比拉兰的小型精品语言中心，适合偏爱潜水与小众海岛慢节奏的游学人群。
 - **Google Map**：[Panglao Island Bohol](https://www.google.com/maps/search/?api=1&query=Panglao+Island+Bohol+Philippines)
 
-![](https://r2blogapi.sphard.com/common/%E5%8E%8B%E7%BC%A9-%E8%8F%B2%E6%95%99%E7%BD%91%E8%AF%BE.jpeg)
+![](https://r2blogapi.sphard.com/common/%E8%8F%B2%E6%95%99%E7%BD%91%E8%AF%BE-new-%E5%8E%8B%E7%BC%A9.jpeg)
 
 <a href="https://www.vultr.com/?ref=9634529-9J">
 <img src="https://r2blogapi.sphard.com/common/banner.png" width="100%" />

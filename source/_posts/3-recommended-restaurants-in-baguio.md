@@ -25,7 +25,7 @@ tags:
 3. Abacus Seafood Restaurant
    地址：[Travelite Hotel Legarda Legarda road, cor Bukaneg St, Baguio, 2600 Benguet](https://www.google.com/maps/place/Abacus+Seafood+Restaurant/@16.4092598,120.5888455,17z/data=!3m1!4b1!4m6!3m5!1s0x3391a1594ea880df:0xdbde4c4f93bb82d4!8m2!3d16.4092598!4d120.5914204!16s%2Fg%2F11fjp9127l?entry=ttu&g_ep=EgoyMDI2MDgxMS4wIKXMDSoASAFQAw%3D%3D)
 
-![](https://r2blogapi.sphard.com/common/%E5%8E%8B%E7%BC%A9-%E8%8F%B2%E6%95%99%E7%BD%91%E8%AF%BE.jpeg)
+![](https://r2blogapi.sphard.com/common/%E8%8F%B2%E6%95%99%E7%BD%91%E8%AF%BE-new-%E5%8E%8B%E7%BC%A9.jpeg)
 
 <a href="https://www.vultr.com/?ref=9634529-9J">
 <img src="https://r2blogapi.sphard.com/common/banner.png" width="100%" />
