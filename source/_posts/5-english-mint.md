@@ -12,6 +12,8 @@ tags:
   - 菲律宾薄荷 English Mint 语言学校
 ---
 
+亲子课程，小朋友至少要满6周岁！
+
 ![](https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20261220-english-mint/1.png)
 ![](https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20261220-english-mint/2.png)
 ![](https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20261220-english-mint/3.png)
