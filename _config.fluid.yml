@@ -132,3 +132,7 @@ theme: landscape
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: ""
+
+# 指定自定义 css 文件路径，路径是相对 source 目录
+custom_css:
+  - /css/custom.css
