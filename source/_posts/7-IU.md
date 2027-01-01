@@ -12,6 +12,8 @@ tags:
   - 菲律宾宿务 IU 语言学校
 ---
 
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=117886685354615&bvid=BV1f82vzaEmn&cid=44980503432&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width="100%" height="500px"></iframe>
+
 ![](https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20270101-IU/1.png)
 ![](https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20270101-IU/2.png)
 ![](https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20270101-IU/3.png)
