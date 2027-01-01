@@ -3,3 +3,11 @@ post-custom {
   padding-left: 0;
   padding-right: 0;
 }
+
+.markdown-body p > img,
+.markdown-body p > a > img,
+.markdown-body figure > img,
+.markdown-body figure > a > img {
+  max-width: 100%;
+  margin: 0rem auto;
+}
