@@ -1,7 +1,7 @@
 .post-content,
 post-custom {
-  padding-left: 0;
-  padding-right: 0;
+  padding-left: 2%;
+  padding-right: 2%;
 }
 
 .markdown-body p > img,
