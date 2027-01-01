@@ -1,7 +1,7 @@
 ---
 title: 菲律宾薄荷 English Mint 语言学校
 date: 2026-12-20 08:06:43
-index_img: https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20261220-english-mint/1.png
+index_img: https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20261220-english-mint/19.png
 categories:
   - 菲律宾游学
 tags:
