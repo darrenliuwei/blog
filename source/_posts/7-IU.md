@@ -1,6 +1,7 @@
 ---
 title: 菲律宾宿务 IU 语言学校
 date: 2027-01-01 19:04:08
+index_img: https://r2blogapi.sphard.com/%E5%8E%8B%E7%BC%A9-20270101-IU/25.png
 categories:
   - 菲律宾游学
 tags:
