@@ -1,0 +1,22 @@
+---
+title: 菲律宾宿务 IU 语言学校
+date: 2027-01-01 19:04:08
+categories:
+  - 菲律宾游学
+tags:
+  - 菲律宾
+  - 菲律宾游学
+  - 菲律宾语言学校
+  - 菲律宾宿务语言学校
+  - 菲律宾宿务 IU 语言学校
+---
+
+![](https://r2blogapi.sphard.com/common/%E8%8F%B2%E6%95%99%E7%BD%91%E8%AF%BE-new-%E5%8E%8B%E7%BC%A9.jpeg)
+
+<a href="https://www.vultr.com/?ref=9634529-9J">
+<img src="https://r2blogapi.sphard.com/common/banner.png" width="100%" />
+</a>
+<br />
+<a href="https://app.cloudcone.com/?ref=3254">
+<img src="https://r2blogapi.sphard.com/common/Gif_banner.gif" width="100%" />
+</a>
